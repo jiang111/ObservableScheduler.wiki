@@ -1,5 +1,5 @@
-Welcome to the ObservableScheduler wiki!
-基础demo:
+ObservableScheduler wiki
+###基础demo:
 ```java
  Subscription mSubscription = JObservable.create(new JObservable.OnSubscribe<List<Bitmap>>() {
             @Override
